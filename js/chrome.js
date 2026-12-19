@@ -35,14 +35,14 @@
       '<li><a href="test.html">Start the profile</a></li>' +
       '<li><a href="about.html">How it is read</a></li>' +
       '<li><a href="privacy.html">Privacy</a></li>' +
-      '<li><a href="contact.html">Book a scoping call</a></li>' +
+      '<li><a href="contact.html">Book a session</a></li>' +
       "</ul></div>" +
       "<div><h2>The practice</h2><ul>" +
       '<li><a href="https://big5.drelijah.org">Big Five assessment</a></li>' +
       '<li><a href="https://drelijah.org">drelijah.org</a></li>' +
       "</ul></div></div>" +
       '<div class="copyright">© ' + year + " Dr Elijah Ting, ED – L&amp;D</div>" +
-      '<p class="credential">Dr Elijah Ting holds an Executive Doctorate in Learning and Development (ED – L&amp;D), a professional doctorate from East Bridge University, a private university in Paris.</p>' +
+      '<p class="credential">Dr Elijah Ting holds an Executive Doctorate in Learning and Development (ED – L&amp;D) from East Bridge University, a private university in Paris.</p>' +
       "</div>";
   }
 })();
