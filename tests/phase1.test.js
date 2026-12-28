@@ -14,6 +14,8 @@ const bundle = [
   fs.readFileSync(path.join(root, "index.html"), "utf8"),
   fs.readFileSync(path.join(root, "about.html"), "utf8"),
   fs.readFileSync(path.join(root, "privacy.html"), "utf8"),
+  fs.readFileSync(path.join(root, "test.html"), "utf8"),
+  fs.readFileSync(path.join(root, "js/results.js"), "utf8"),
   readme
 ].join("\n");
 
@@ -71,8 +73,14 @@ contactPaid.forEach(function (href) {
 });
 
 assert.ok(chromeJs.includes('href="contact.html">Book a session</a>'));
-assert.ok(chromeJs.includes("an Executive Doctorate in Learning and Development"));
+assert.ok(chromeJs.includes("an Executive Doctorate in Learning &amp; Development"));
+assert.ok(chromeJs.includes("<h2>Dr Elijah Ting</h2>"));
+assert.ok(chromeJs.includes("<em>Executive Doctorate in Learning &amp; Development</em>"));
 assert.ok(chromeJs.includes("mailto:elijah@drelijah.org"));
+assert.ok(resultsHtml.includes("Dr Elijah Ting (Executive Doctorate in Learning &amp; Development)"));
+assert.ok(contactHtml.includes("Dr Elijah Ting (Executive Doctorate in Learning &amp; Development)"));
+assert.ok(!/ED\s*[–-]\s*L&(amp;)?D/.test(bundle));
+assert.ok(!/Executive Doctorate in L&(amp;)?D/.test(bundle));
 assert.ok(!/professional doctorate/i.test(bundle));
 assert.ok(!/scoping call/i.test(bundle));
 assert.ok(!/RightPath/i.test(bundle));
@@ -81,5 +89,10 @@ assert.ok(!/\bINTI\b/.test(bundle));
 assert.ok(!/Dr\.\s*Elijah/.test(bundle));
 assert.ok(!/Elijah@drelijah\.org/.test(bundle));
 assert.ok(!/Drelijah\.org/.test(bundle));
+assert.ok(!/accredited/i.test(bundle));
+assert.ok(!/recognised/i.test(bundle));
+assert.ok(!/recognized/i.test(bundle));
+assert.ok(!/PhD-equivalent/i.test(bundle));
+assert.ok(!/candidacy/i.test(bundle));
 
 console.log("All Phase 1 fixtures passed.");

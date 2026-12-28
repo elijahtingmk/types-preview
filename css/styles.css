@@ -128,6 +128,7 @@ p:last-child { margin-bottom: 0; }
   justify-content: space-between;
   gap: 1rem;
   min-height: var(--header-h);
+  padding: 0.55rem 0;
 }
 .brand {
   text-decoration: none;
@@ -145,6 +146,11 @@ p:last-child { margin-bottom: 0; }
   font-size: 0.75rem;
   color: var(--muted);
   font-weight: 500;
+  line-height: 1.35;
+}
+.brand-by em {
+  font-style: italic;
+  font-weight: 400;
 }
 .nav {
   display: flex;
@@ -163,6 +169,14 @@ p:last-child { margin-bottom: 0; }
 .nav a:hover, .nav a[aria-current="page"] {
   color: var(--navy);
   border-bottom-color: var(--gold);
+}
+@media (max-width: 719px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.75rem 0 0.85rem;
+  }
+  .nav { justify-content: flex-start; }
 }
 
 .hero {
@@ -228,7 +242,15 @@ p:last-child { margin-bottom: 0; }
 .site-footer h2 {
   color: var(--cream);
   font-size: 1.25rem;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+.footer-degree {
+  margin: 0 0 0.65rem;
+  color: #cfc6b6;
+  font-size: 0.95rem;
+}
+.footer-degree em {
+  font-style: italic;
 }
 .site-footer a { color: var(--gold-soft); text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
