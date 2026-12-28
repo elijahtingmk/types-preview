@@ -13,7 +13,7 @@
 
   const result = profile(ITEMS, answers);
   document.getElementById("type-letters").textContent = result.type;
-  document.title = result.type + " · 16-type personality profile | Dr Elijah Ting, ED – L&D";
+  document.title = result.type + " · 16-type personality profile | Dr Elijah Ting — Executive Doctorate in Learning & Development";
 
   const note = document.getElementById("balance-note");
   if (result.balancedCount > 0) note.hidden = false;
