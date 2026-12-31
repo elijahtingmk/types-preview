@@ -19,8 +19,8 @@ const bundle = [
   readme
 ].join("\n");
 
-const wpb5WhatsApp =
-  "https://wa.me/60163684188?text=Hi%20Dr%20Elijah%2C%20I%20just%20completed%20my%20profile%20on%20types.drelijah.org%20and%20would%20like%20to%20book%20a%20WPB5%20Leadership%20Debrief%20(from%20RM1%2C200).";
+const debriefWhatsApp =
+  "https://wa.me/60163684188?text=Hi%20Dr%20Elijah%2C%20I%20just%20completed%20my%20profile%20on%20types.drelijah.org%20and%20would%20like%20to%20book%20a%20Big%20Five%20Leadership%20Debrief%20(from%20RM1%2C200).";
 const careerWhatsApp =
   "https://wa.me/60163684188?text=Hi%20Dr%20Elijah%2C%20I%20just%20completed%20my%20profile%20on%20types.drelijah.org%20and%20would%20like%20to%20book%20a%20Career%20Direction%20consultation.";
 
@@ -31,11 +31,16 @@ assert.ok(readingAt !== -1);
 assert.ok(paidAt > readingAt);
 assert.ok(bigFiveAt > paidAt);
 
-assert.ok(resultsHtml.includes("Book a WPB5 Leadership Debrief (from RM1,200)"));
+assert.ok(resultsHtml.includes("<h3>Big Five Leadership Debrief</h3>"));
+assert.ok(resultsHtml.includes("A one-to-one debrief of your Big Five results from big5.drelijah.org, for leaders."));
+assert.ok(resultsHtml.includes("Book a Big Five Leadership Debrief (from RM1,200)"));
 assert.ok(resultsHtml.includes("Book Career Direction (Student RM650 · Adult RM1,800)"));
-assert.ok(resultsHtml.includes('href="' + wpb5WhatsApp + '"'));
+assert.ok(resultsHtml.includes('href="' + debriefWhatsApp + '"'));
 assert.ok(resultsHtml.includes('href="' + careerWhatsApp + '"'));
-assert.ok(resultsHtml.includes('href="https://drelijah.org/workplace-big-five?from=types-result"'));
+assert.ok(resultsHtml.includes('href="https://drelijah.org/big-five-debrief?from=types-result"'));
+assert.ok(!resultsHtml.includes("WPB5"));
+assert.ok(!resultsHtml.includes("WorkPlace Big Five"));
+assert.ok(!resultsHtml.includes("workplace-big-five"));
 assert.ok(resultsHtml.includes('href="https://drelijah.org/career-direct?from=types-result"'));
 assert.ok(resultsHtml.includes(">Full details</a>"));
 assert.ok(resultsHtml.includes("Take the Big Five assessment"));
