@@ -54,7 +54,7 @@ assert.ok(contactHtml.includes("Earned Leadership™ 30-Day Executive Decision S
 assert.ok(contactHtml.includes("RM2,500"));
 assert.ok(contactHtml.includes("Monthly 1:1 Coaching Retainer"));
 assert.ok(contactHtml.includes("RM1,800/mo"));
-assert.ok(contactHtml.includes("WorkPlace Big Five Profile™ (WPB5) Leadership Debrief"));
+assert.ok(contactHtml.includes("Big Five Leadership Debrief"));
 assert.ok(contactHtml.includes("From RM1,200"));
 assert.ok(contactHtml.includes("Working Adult Career Direction"));
 assert.ok(contactHtml.includes("RM1,800"));
