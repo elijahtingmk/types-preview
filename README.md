@@ -48,7 +48,7 @@ Saving a profile does not send an enquiry. Mail and the private-message alert st
 
 ## Name and trademarks
 
-This site uses **Dr Elijah Ting** and **Dr Elijah Ting (Executive Doctorate in Learning & Development)** in single-line copy, and a two-line footer attribution of **Dr Elijah Ting** with *Executive Doctorate in Learning & Development* on the degree line. The results page and the contact page name the paid 1:1 sessions, including WorkPlace Big Five Profile™ (WPB5) and Earned Leadership™.
+This site uses **Dr Elijah Ting** and **Dr Elijah Ting (Executive Doctorate in Learning & Development)** in single-line copy, and a two-line footer attribution of **Dr Elijah Ting** with *Executive Doctorate in Learning & Development* on the degree line. The results page and the contact page name the paid 1:1 sessions, including Big Five Leadership Debrief and Earned Leadership™. The results-page debrief is a one-to-one conversation about Big Five results from big5.drelijah.org, priced from RM1,200, with full details at https://drelijah.org/big-five-debrief?from=types-result.
 
 ## Running locally
 
